@@ -1,0 +1,8 @@
+requests
+python-dotenv
+requests
+python-dotenv
+sounddevice 
+scipy 
+langdetect
+playsound==1.2.2
